@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/profile">
+
+    <!-- Back arrow — top left -->
+    <Button
+        android:id="@+id/btn_back"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentTop="true"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="36dp"
+        android:text="←"
+        android:textSize="22sp"
+        android:textColor="#FFFFFF"
+        android:background="?attr/selectableItemBackgroundBorderless" />
+
+    <ImageView
+        android:id="@+id/iv_logo"
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="56dp"
+        android:src="@drawable/logo"
+        android:scaleType="fitCenter" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/iv_logo"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="12dp"
+        android:text="Reset Password
+        (Under Development) "
+        android:gravity="center"
+        android:textSize="34sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:shadowColor="#66000000"
+        android:shadowRadius="8"
+        android:shadowDx="0"
+        android:shadowDy="2" />
+
+    <TextView
+        android:id="@+id/tv_instruction"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/iv_logo"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="120dp"
+        android:layout_marginStart="28dp"
+        android:layout_marginEnd="28dp"
+        android:text="Enter your email and we'll send you a reset link."
+        android:textColor="#DDFFFFFF"
+        android:textSize="15sp"
+        android:gravity="center"
+        android:shadowColor="#AA000000"
+        android:shadowRadius="5"
+        android:shadowDx="0"
+        android:shadowDy="1" />
+
+    <EditText
+        android:id="@+id/et_new_password"
+        android:layout_width="match_parent"
+        android:layout_height="54dp"
+        android:layout_below="@id/tv_instruction"
+        android:layout_marginTop="28dp"
+        android:layout_marginStart="28dp"
+        android:layout_marginEnd="28dp"
+        android:background="@drawable/bg_input_field"
+        android:paddingStart="18dp"
+        android:paddingEnd="18dp"
+        android:hint="Email address"
+        android:textColorHint="#94A3B8"
+        android:textColor="#1E293B"
+        android:textSize="16sp"
+        android:inputType="textEmailAddress" />
+
+    <EditText
+        android:id="@+id/et_confirm_password"
+        android:layout_width="match_parent"
+        android:layout_height="54dp"
+        android:layout_below="@id/et_new_password"
+        android:layout_marginTop="12dp"
+        android:layout_marginStart="28dp"
+        android:layout_marginEnd="28dp"
+        android:background="@drawable/bg_input_field"
+        android:paddingStart="18dp"
+        android:paddingEnd="18dp"
+        android:hint="Confirm new password"
+        android:textColorHint="#94A3B8"
+        android:textColor="#1E293B"
+        android:textSize="16sp"
+        android:inputType="textPassword"
+        android:visibility="gone" />
+
+    <Button
+        android:id="@+id/btn_reset"
+        android:layout_width="match_parent"
+        android:layout_height="54dp"
+        android:layout_below="@id/et_new_password"
+        android:layout_marginTop="24dp"
+        android:layout_marginStart="28dp"
+        android:layout_marginEnd="28dp"
+        android:text="SEND RESET LINK"
+        android:textStyle="bold"
+        android:textSize="16sp"
+        android:textColor="#FFFFFF"
+        android:background="@drawable/bg_btn_primary"
+        android:elevation="4dp" />
+
+</RelativeLayout>
